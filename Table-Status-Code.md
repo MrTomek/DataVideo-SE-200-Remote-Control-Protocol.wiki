@@ -6,10 +6,10 @@
 ### Current_User_Number (Byte 1)
 Current user number (0…5), number 0 corresponds to the Master User which other the other users settings and adjustments can be linked to
 
-### Input_A, Input_B, PiP_Input  (Byte 2)
+### Input_A, Input_B, PiP_Input  (Byte 2,3,4)
 Input number currently switched to the multiplexor’s Line A, multiplexor’s Line B and PiP shaper input
 
-### Effect (Byte 3)
+### Effect (Byte 5)
 Currently set transition effect (curtains): 
 
 	r FB B1 B0 E3 E2 E1 E0 
@@ -20,7 +20,7 @@ Currently set transition effect (curtains):
  -  **E3** effect inversion flag(0 – direct, 1 – inverse)
  -  **E2, E1, E0** effect number(0… 5)
 
-### Speed (Byte 4)
+### Speed (Byte 6)
 Number of the pressed key for speed selection (0… 4);
 
 ### Speed_Value_0-4 (Byte 7 - 11)
